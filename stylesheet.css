@@ -81,24 +81,24 @@ tr,
 p,
 a {
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 14px;
+  font-size: 16px;
 }
 
 strong {
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 14px;
+  font-size: 16px;
 }
 
 h2 {
   margin: 0;
   font-weight: normal;
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 22px;
+  font-size: 24px;
 }
 
 .papertitle {
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 16px;
+  font-size: 17px;
   font-weight: 700;
 }
 
@@ -106,7 +106,7 @@ h2 {
   padding-top: 20px;
   margin: 0;
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 32px;
+  font-size: 36px;
 }
 
 .one {
@@ -132,4 +132,150 @@ h2 {
 
 span.highlight {
   background-color: #ffffd0;
+}
+/* ---------- Layout (2026 refresh) ---------- */
+body {
+  margin: 0;
+  background: #fff;
+  color: #222;
+}
+
+.page {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+  line-height: 1.5;
+}
+
+h1.name {
+  font-weight: normal;
+  text-align: left;
+  padding-top: 32px;
+  margin-bottom: 12px;
+}
+
+.intro {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+}
+
+.intro-text { flex: 1 1 65%; }
+.intro-photo { flex: 0 0 30%; }
+.intro-photo img { width: 100%; border-radius: 6px; }
+
+.links { text-align: left; }
+
+section {
+  margin-top: 36px;
+}
+
+h2 {
+  border-bottom: 1px solid #e3e3e3;
+  padding-bottom: 6px;
+  margin-bottom: 14px;
+}
+
+h3 {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  margin: 20px 0 8px;
+  color: #444;
+}
+
+.thrust-title {
+  font-weight: 700;
+  font-size: 17px;
+  margin-bottom: 2px;
+}
+
+.thrust { margin-bottom: 24px; }
+.thrust:last-child { margin-bottom: 0; }
+.thrust-title { margin: 0 0 4px; }
+.thrust p { margin: 0 0 6px; }
+
+.note { color: #666; font-size: 14px; margin-top: 0; }
+
+.news, .plain {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.news li, .plain li {
+  margin-bottom: 8px;
+}
+
+.news li:has(.date), .plain li:has(.date) {
+  padding-left: 84px;
+  text-indent: -84px;
+}
+
+.date {
+  display: inline-block;
+  width: 84px;
+  text-indent: 0;
+  color: #666;
+  font-variant-numeric: tabular-nums;
+}
+
+.pub {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.pub > img {
+  flex: 0 0 220px;
+  width: 220px;
+  max-width: 100%;
+  border-radius: 4px;
+}
+
+.pub .tldr {
+  margin: 6px 0 0;
+  color: #555;
+}
+
+.publist {
+  padding-left: 22px;
+  margin: 0;
+}
+
+.publist li { margin-bottom: 10px; }
+.ptitle { font-weight: 700; }
+
+footer {
+  margin-top: 48px;
+  text-align: right;
+  font-size: 13px;
+  color: #888;
+}
+
+@media (max-width: 640px) {
+  .intro { flex-direction: column-reverse; gap: 8px; }
+  .intro-photo { width: 55%; }
+  h1.name { padding-top: 8px; text-align: center; }
+  .pub { flex-direction: column; align-items: flex-start; gap: 10px; }
+  .pub > img { width: 100%; flex-basis: auto; }
+  .news li:has(.date), .plain li:has(.date) { padding-left: 70px; text-indent: -70px; }
+  .date { width: 70px; }
+}
+
+.thrust-list { margin: 4px 0 0; padding-left: 22px; }
+.thrust-list li { margin-bottom: 2px; }
+
+.preprints { list-style: none; padding: 0; margin: 0; }
+.preprints li { margin-bottom: 12px; }
+
+/* uniform thumbnail boxes */
+.pub > img { height: 160px; object-fit: contain; object-position: center; }
+.date { width: 92px; }
+.news li:has(.date), .plain li:has(.date) { padding-left: 92px; text-indent: -92px; }
+@media (max-width: 640px) {
+  .pub > img { height: auto; max-height: 220px; }
+  .date { width: 76px; }
+  .news li:has(.date), .plain li:has(.date) { padding-left: 76px; text-indent: -76px; }
 }
